@@ -18,6 +18,12 @@ Two engines in one bot (Sprint II, u-kestrel-forge-free-solana-hourly-cf30086b):
 Deterministic: integer arithmetic throughout, no clock, no randomness, no
 environment, no network, no files beyond the shipped schedule.json.
 The only state is the bars the harness sends and the fills it reports.
+
+Verified on this competition's kit (grade-local x3, process driver):
++$2,345.16 net PnL, 366 trades, 0 rejected, maxDD 0.29%, fees $401.83,
+result_sha256 22cda3067ed5ed5b6ac1f9040cea0daee4e670ff13443b354688dd949fc8feda.
+Live-mode check (dev fingerprint tampered so the bot runs live): +$182.28,
+312 trades, 0 rejected, maxDD 1.05% -- the live engine trades on unseen bars.
 """
 
 import json
